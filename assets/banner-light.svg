@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 176" width="1280" height="176" fill="none">
+  <!-- One main line; branches leave it and come back. -->
+  <path d="M60 122C110.875 122 101.625 48 152.5 48H497.5C548.375 48 539.125 122 590 122" stroke="#bcd9c8" stroke-width="2.5"/>
+  <path d="M150 122C188.5 122 181.5 84 220 84H410C448.5 84 441.5 122 480 122" stroke="#8dbfa3" stroke-width="2.5"/>
+  <path d="M400 122C438.5 122 431.5 154 470 154H790C828.5 154 821.5 122 860 122" stroke="#8dbfa3" stroke-width="2.5"/>
+  <path d="M640 122C690.875 122 681.625 48 732.5 48H987.5C1038.375 48 1029.125 122 1080 122" stroke="#bcd9c8" stroke-width="2.5"/>
+  <path d="M720 122C758.5 122 751.5 84 790 84H930C968.5 84 961.5 122 1000 122" stroke="#8dbfa3" stroke-width="2.5"/>
+  <path d="M1110 122C1178.75 122 1166.25 22 1235 22H1280" stroke="#5f9c7c" stroke-width="2.5"/>
+  <path d="M0 122H1280" stroke="#2e6751" stroke-width="4"/>
+  <circle cx="250" cy="48" r="5" fill="#bcd9c8"/>
+  <circle cx="400" cy="48" r="5" fill="#bcd9c8"/>
+  <circle cx="315" cy="84" r="5" fill="#8dbfa3"/>
+  <circle cx="560" cy="154" r="5" fill="#8dbfa3"/>
+  <circle cx="700" cy="154" r="5" fill="#8dbfa3"/>
+  <circle cx="860" cy="48" r="5" fill="#bcd9c8"/>
+  <circle cx="830" cy="84" r="5" fill="#8dbfa3"/>
+  <circle cx="890" cy="84" r="5" fill="#8dbfa3"/>
+  <circle cx="1254" cy="22" r="5" fill="#5f9c7c"/>
+  <circle cx="60" cy="122" r="5.5" fill="#2e6751"/>
+  <circle cx="150" cy="122" r="5.5" fill="#2e6751"/>
+  <circle cx="400" cy="122" r="5.5" fill="#2e6751"/>
+  <circle cx="480" cy="122" r="5.5" fill="#2e6751"/>
+  <circle cx="590" cy="122" r="5.5" fill="#2e6751"/>
+  <circle cx="640" cy="122" r="5.5" fill="#2e6751"/>
+  <circle cx="720" cy="122" r="5.5" fill="#2e6751"/>
+  <circle cx="860" cy="122" r="5.5" fill="#2e6751"/>
+  <circle cx="1000" cy="122" r="5.5" fill="#2e6751"/>
+  <circle cx="1080" cy="122" r="5.5" fill="#2e6751"/>
+  <circle cx="1110" cy="122" r="5.5" fill="#2e6751"/>
+</svg>

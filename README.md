@@ -5,58 +5,44 @@
 
 # Hi, I'm Niyas
 
-I make open-source software that you can run, read and change yourself. This account is where I publish it and look after
-it: complete applications first, then developer tools and skills for AI agents.
+I build open-source applications, AI skills, developer tools and templates that you can run, read and change yourself.
+This is where I release them, and I aim to do that regularly.
 
-## Projects
+## Featured
 
-### [Open Fieldwork](https://github.com/niyasnext/Open-Fieldwork)
+<!-- One block per project: icon and name, what it does, badges, links. Copy the block to add the next one. -->
+
+### [<img src="https://raw.githubusercontent.com/niyasnext/Open-Fieldwork/main/docs/assets/logo.svg" alt="" width="26" height="26" align="top"> Open Fieldwork](https://github.com/niyasnext/Open-Fieldwork)
+
+Self-hosted software for companies whose work happens at the customer's address, such as cleaning, lawn care or plumbing.
+It covers the schedule, quotes, jobs, invoices and a client portal, and the phone view keeps working without a signal.
+Read the [current limits](https://github.com/niyasnext/Open-Fieldwork#current-limits) before you rely on it.
 
 [![Latest release](https://img.shields.io/github/v/release/niyasnext/Open-Fieldwork?style=flat-square&label=release&color=2e6751)](https://github.com/niyasnext/Open-Fieldwork/releases)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-2e6751?style=flat-square)](https://github.com/niyasnext/Open-Fieldwork/blob/main/LICENSE)
-
-Field service management that a company hosts itself, for work that happens at the customer's address: cleaning, lawn
-care, plumbing, property maintenance. It covers the schedule, quotes, jobs, invoices, a client portal, and a phone view
-that keeps working without a signal.
-
-It is young, and its README says plainly [what it cannot do yet](https://github.com/niyasnext/Open-Fieldwork#current-limits).
-
-[![TypeScript](https://img.shields.io/badge/TypeScript-11382e?style=flat-square&logo=typescript&logoColor=9fd3b4)](https://www.typescriptlang.org)
-[![Next.js](https://img.shields.io/badge/Next.js-11382e?style=flat-square&logo=nextdotjs&logoColor=9fd3b4)](https://nextjs.org)
-[![NestJS](https://img.shields.io/badge/NestJS-11382e?style=flat-square&logo=nestjs&logoColor=9fd3b4)](https://nestjs.com)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-11382e?style=flat-square&logo=postgresql&logoColor=9fd3b4)](https://www.postgresql.org)
-[![Docker](https://img.shields.io/badge/Docker-11382e?style=flat-square&logo=docker&logoColor=9fd3b4)](https://www.docker.com)
+[![Built with TypeScript](https://img.shields.io/badge/TypeScript-11382e?style=flat-square&logo=typescript&logoColor=9fd3b4)](https://github.com/niyasnext/Open-Fieldwork#tech-stack-and-project-structure)
 
 [Quick start](https://github.com/niyasnext/Open-Fieldwork#quick-start) ·
 [Documentation](https://github.com/niyasnext/Open-Fieldwork/blob/main/docs/README.md) ·
-[Roadmap](https://github.com/niyasnext/Open-Fieldwork/blob/main/ROADMAP.md)
-
-## Follow along
-
-I plan to release open-source projects regularly: applications, AI skills, developer tools and templates.
-
-- **Follow [@niyasnext](https://github.com/niyasnext)** to see new projects as they come out.
-- **Star [Open Fieldwork](https://github.com/niyasnext/Open-Fieldwork)** if you find it useful. Stars help other people
-  discover it, and encourage me to release more.
-- **Join in:** report a bug, suggest an idea or pick up a
-  [good first issue](https://github.com/niyasnext/Open-Fieldwork/issues?q=is%3Aopen+label%3A%22good+first+issue%22).
+[Good first issues](https://github.com/niyasnext/Open-Fieldwork/issues?q=is%3Aopen+label%3A%22good+first+issue%22) ·
+[Discussions](https://github.com/niyasnext/Open-Fieldwork/discussions)
 
 ## How I work
 
-- **Your data and your machine come first.** Software should run without an account with me, and without reporting back.
+- **Your data stays yours.** Software should run without an account with me, and without reporting back.
 - **Limits belong in the README.** You should know what is missing before you install something.
 - **Documentation is part of the change.** If the behavior changes, the page that describes it changes too.
 - **Permissive licenses.** Use it at work, change it, build on it.
-- **Few projects, looked after.** When I stop working on one, I say so and archive it.
+- **A clear status.** Each project says whether it is active, finished or archived.
 
-The details are in my [project guide](PROJECT_GUIDE.md): how repositories are named, licensed, versioned and retired.
+My [project guide](PROJECT_GUIDE.md) has the details, from naming and licenses to what a skill needs before I publish it.
 
 ## Take part
 
-You do not have to write code. Trying an installation and telling me where it got stuck helps as much as a pull request.
+Follow [@niyasnext](https://github.com/niyasnext) for new releases, and please star a project if it is useful to you: it
+helps other people find it. There are other good ways to help, and most of them need no code:
 
-- **First contribution?** Pick a [good first issue](https://github.com/niyasnext/Open-Fieldwork/issues?q=is%3Aopen+label%3A%22good+first+issue%22).
-  Each one names the files involved and says when it is done.
-- **Question or idea?** Start a [discussion](https://github.com/niyasnext/Open-Fieldwork/discussions).
-- **Found a security problem?** Please use the
-  [private form](https://github.com/niyasnext/Open-Fieldwork/security/advisories/new) instead of an issue.
+- **Try something** and tell me where you got stuck. That is worth as much as a pull request.
+- **Ask a question or suggest an idea** in the project's discussions.
+- **Pick a good first issue.** Each one names the files involved and says when it is done.
+- **Report a security problem** privately, with "Report a vulnerability" on the project's Security tab.

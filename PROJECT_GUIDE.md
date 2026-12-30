@@ -1,44 +1,35 @@
 # Project guide
 
-How I set up, name, license and retire the projects on this account. It is here so that contributors know what to expect,
-and so that I decide these things once.
-
-[Open Fieldwork](https://github.com/niyasnext/Open-Fieldwork) is the only published project so far. It is older than this
-page and keeps its capitalized name; the rest applies to it as well.
+I build open-source applications, AI skills, developer tools and templates. This page says how they are organized, named,
+licensed and versioned, so that you know what to expect before you use one or contribute to it.
 
 ## Where things go
 
-| Kind                      | Repository                                  | Name                                 |
-| ------------------------- | ------------------------------------------- | ------------------------------------ |
-| Application               | One each                                    | The product's name: `open-fieldwork` |
-| Developer tool            | One each                                    | What it does: `check-links`          |
-| AI skills                 | One shared collection, one folder per skill | `skills`                             |
-| Reusable CI and workflows | One shared collection                       | `workflows`                          |
-| Template                  | One each, marked as a template repository   | `template-` and what it starts       |
+- **An application** has its own repository, named after the product.
+- **A developer tool** has its own repository, named for what it does, in the style of `check-links`.
+- **AI skills** go into one shared collection, with a folder for each skill.
+- **Reusable workflows** for CI and automation go into one shared collection.
+- **A template** has its own repository, marked as a template on GitHub. Its name starts with `template-`.
 
-The names in this table are examples and plans, not links to finished work.
+New names are lowercase with hyphens. A repository that already has another name keeps it, so that links go on working.
 
-Names are lowercase with hyphens. Something small starts in a collection. It gets its own repository when it needs its own
-releases, its own dependencies or its own issue list, and the collection then links to it.
+Something small starts in a collection. It moves to its own repository when it needs its own releases, dependencies or
+issue list, and the collection then links to it.
 
 ## AI skills
 
 Skills follow the open [Agent Skills specification](https://agentskills.io/specification), so they are not tied to one
-product:
+product. Each one is a folder with the same name as the skill:
 
 ```text
-skills/
-├── README.md              what is here, and how to install it
-├── LICENSE
-└── skills/
-    └── skill-name/        the folder and the skill have the same name
-        ├── SKILL.md       name, description, instructions
-        ├── scripts/       optional: code the agent runs
-        ├── references/    optional: detail it reads when needed
-        └── assets/        optional: templates and data
+skill-name/
+├── SKILL.md      what it does, and how
+├── scripts/      code the agent runs
+├── references/   further reading
+└── assets/       templates and data
 ```
 
-Before a skill is published:
+Only `SKILL.md` is required. Before a skill is published:
 
 - The description says what it does **and** when to use it, because that is how an agent decides to load it.
 - `SKILL.md` stays under 500 lines. Longer material goes to `references/`.
@@ -51,7 +42,7 @@ Before a skill is published:
 
 - [ ] A README that says what it is, who it is for, how to start, and what it cannot do yet
 - [ ] A license file
-- [ ] A one-sentence description and topics that people would search for
+- [ ] A one-sentence description, and topics that people would search for
 - [ ] A quick start that was followed once on a clean copy
 - [ ] Automated checks that run on every pull request
 - [ ] A private way to report security problems
@@ -61,10 +52,10 @@ Projects that take contributions also have a contributing guide, a code of condu
 
 ## Licenses
 
-| What                                | Default                                                 | Why                                                         |
-| ----------------------------------- | ------------------------------------------------------- | ----------------------------------------------------------- |
-| Applications, tools and skills      | [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) | Permissive, with a clear patent grant                       |
-| Templates and snippets to be copied | [MIT-0](https://spdx.org/licenses/MIT-0.html)           | No notice to carry along when you copy a file into your own |
+- **Applications, tools and skills** use [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) by default. It is
+  permissive and has a clear patent grant.
+- **Templates and snippets** use [MIT-0](https://spdx.org/licenses/MIT-0.html) by default, so there is no notice to carry
+  along when you copy a file into your own project.
 
 The `LICENSE` file in each repository is what counts. Contributions are accepted under the same license, with a sign-off
 ([DCO](https://developercertificate.org)) and without a contributor license agreement.

@@ -21,11 +21,11 @@ that keeps working without a signal.
 
 It is young, and its README says plainly [what it cannot do yet](https://github.com/niyasnext/Open-Fieldwork#current-limits).
 
-![TypeScript](https://img.shields.io/badge/TypeScript-11382e?style=flat-square&logo=typescript&logoColor=9fd3b4)
-![Next.js](https://img.shields.io/badge/Next.js-11382e?style=flat-square&logo=nextdotjs&logoColor=9fd3b4)
-![NestJS](https://img.shields.io/badge/NestJS-11382e?style=flat-square&logo=nestjs&logoColor=9fd3b4)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-11382e?style=flat-square&logo=postgresql&logoColor=9fd3b4)
-![Docker](https://img.shields.io/badge/Docker-11382e?style=flat-square&logo=docker&logoColor=9fd3b4)
+[![TypeScript](https://img.shields.io/badge/TypeScript-11382e?style=flat-square&logo=typescript&logoColor=9fd3b4)](https://www.typescriptlang.org)
+[![Next.js](https://img.shields.io/badge/Next.js-11382e?style=flat-square&logo=nextdotjs&logoColor=9fd3b4)](https://nextjs.org)
+[![NestJS](https://img.shields.io/badge/NestJS-11382e?style=flat-square&logo=nestjs&logoColor=9fd3b4)](https://nestjs.com)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-11382e?style=flat-square&logo=postgresql&logoColor=9fd3b4)](https://www.postgresql.org)
+[![Docker](https://img.shields.io/badge/Docker-11382e?style=flat-square&logo=docker&logoColor=9fd3b4)](https://www.docker.com)
 
 [Quick start](https://github.com/niyasnext/Open-Fieldwork#quick-start) ·
 [Documentation](https://github.com/niyasnext/Open-Fieldwork/blob/main/docs/README.md) ·

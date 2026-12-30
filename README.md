@@ -31,14 +31,15 @@ It is young, and its README says plainly [what it cannot do yet](https://github.
 [Documentation](https://github.com/niyasnext/Open-Fieldwork/blob/main/docs/README.md) ·
 [Roadmap](https://github.com/niyasnext/Open-Fieldwork/blob/main/ROADMAP.md)
 
-## What comes next
+## Follow along
 
-Nothing below is published yet. A project joins the list above once you can use it.
+I plan to release open-source projects regularly: applications, AI skills, developer tools and templates.
 
-- **AI skills:** small, readable instructions that teach Claude and other AI agents to do one task well, in the open
-  [Agent Skills](https://agentskills.io) format.
-- **Developer tools:** command-line helpers and automation that do one job, with few dependencies.
-- **Templates and workflows:** starting points for repositories, documentation and CI that are meant to be copied.
+- **Follow [@niyasnext](https://github.com/niyasnext)** to see new projects as they come out.
+- **Star [Open Fieldwork](https://github.com/niyasnext/Open-Fieldwork)** if you find it useful. Stars help other people
+  discover it, and encourage me to release more.
+- **Join in:** report a bug, suggest an idea or pick up a
+  [good first issue](https://github.com/niyasnext/Open-Fieldwork/issues?q=is%3Aopen+label%3A%22good+first+issue%22).
 
 ## How I work
 
